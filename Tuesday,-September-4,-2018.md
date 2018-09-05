@@ -1,0 +1,5 @@
+Because our project week was compressed by having a holiday on Monday, we started working on our server last Friday. We built out some basic routes, got all of our dependencies installed and talking to each other, and generally did as much as we could to put ourselves in a good position for our sprint on Tuesday.
+
+That work paid off nicely. Diego and Vince went to work on the back-end, resolving routes and wrapping their heads around the GitHub API, while Candice and Heather built our site from scratch using EJS, styling with CSS as they went. It's always difficult to work on a project where you can't really see the fruits of your labor for hours on end, but by the middle of the day, our project had already taken shape.
+
+By the end of the day, we had an incomplete, but working, prototype of our site, complete with working API hits, navigation, full styling, and server routes that play nice with the site itself. In short, we're working our way toward MVP, which should be very attainable on Wednesday.
